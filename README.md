@@ -18,6 +18,7 @@ Building practical full-stack web applications and applied AI systems—from MER
 - 🎓 **Computer Science & Engineering** undergraduate specializing in **Artificial Intelligence & Machine Learning**
 - 💻 **Full-Stack & Java Development:** Designing responsive frontends, RESTful APIs, and database-backed applications using the **MERN stack** and **Java**
 - 🤖 **Applied AI:** Building practical **LLM**, **RAG**, and **ML** workflows that solve real-world engineering and productivity problems
+- 📜 **Certifications:** IBM *Artificial Intelligence Fundamentals* (2026) · Hugging Face *AI Agents* (2026)
 - 🤝 **Open to:** Software engineering roles, freelance/client projects, and open-source collaboration
 
 ---
@@ -67,12 +68,29 @@ Building practical full-stack web applications and applied AI systems—from MER
 
 ## 📌 Featured Projects
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[LinkedAI](https://github.com/rayapatiravitheja?tab=repositories&q=LinkedAI)** | AI-powered assistant and workflow platform for smarter professional networking and content generation. | `Python` `LLMs` `React` `Node.js` |
-| **[InventoryPro](https://github.com/rayapatiravitheja?tab=repositories&q=InventoryPro)** | Full-stack inventory management system with real-time stock tracking, analytics, and role-based access. | `MongoDB` `Express` `React` `Node.js` |
-| **[AI Code Review Bot](https://github.com/rayapatiravitheja?tab=repositories&q=Code+Review)** | Automated code review assistant that analyzes pull requests and suggests actionable quality & security improvements. | `Python` `LLMs` `GitHub` |
-| **[HQMS](https://github.com/rayapatiravitheja?tab=repositories&q=HQMS)** | Hospital Queue Management System streamlining patient registration, scheduling, and queue tracking. | `Java` `MySQL` `Full-Stack` |
+### **LinkedAI** — Multi-User Career & Proctored AI Interview Platform
+Scouts LinkedIn Easy Apply roles with Playwright and ranks them using an explainable 4-factor fit score (7.4% MAE, 0.6606 Spearman correlation).  
+Includes a proctored Gemini mock-interview studio with fullscreen/camera/mic checks and 5 resume-based round types de-duplicated across the last 60 questions.  
+Secured with Firebase Auth, per-user Firestore rules, an AES-256-GCM cookie vault, and Zod validation, deployed on Render (Docker) and Firebase Hosting.  
+🔗 **[GitHub Repo](https://github.com/rayapatiravitheja?tab=repositories&q=LinkedAI)** · `React` `Vite` `Tailwind CSS` `Node.js` `Express.js` `Playwright` `Firebase` `Google Gemini` `Docker`
+
+### **InventoryPro** — Inventory & Warehouse Management System
+Built a multi-warehouse MERN inventory system managing 5 warehouses and 30 product records with real-time stock tracking.  
+Implemented role-based access control for 3 roles (Administrator, Warehouse Manager, Customer) across 7 protected endpoints.  
+Automated purchase orders, inter-warehouse transfers, dispatch, and stock reconciliation workflows, cutting manual stock updates by 83%.  
+🔗 **[GitHub Repo](https://github.com/rayapatiravitheja?tab=repositories&q=InventoryPro)** · `MongoDB` `Express.js` `React.js` `Node.js`
+
+### **AI Code Review Bot** — Automated GitHub PR Reviewer
+Receives GitHub pull request webhooks and reviews code for quality, style, and security issues (tested on 7 PRs across 4 repositories).  
+Runs an asynchronous webhook pipeline combining static analysis and LLM review within 96 seconds of a PR opening.  
+Uses context-aware prompts to flag edge-case bugs and logic problems and posts inline fix suggestions directly on the PR.  
+🔗 **[GitHub Repo](https://github.com/rayapatiravitheja?tab=repositories&q=Code+Review)** · `Node.js` `GitHub Webhooks` `LLM APIs` `REST APIs`
+
+### **HQMS** — Hospital Queue Management System
+Streamlines patient registration, appointment scheduling, and real-time queue tracking for hospital workflows.  
+Reduces front-desk bottlenecks with structured queue states and role-based operational views.  
+Built with a relational backend to ensure reliable, consistent patient and visit record management.  
+🔗 **[GitHub Repo](https://github.com/rayapatiravitheja?tab=repositories&q=HQMS)** · `Java` `MySQL` `Full-Stack`
 
 > 🔗 Explore more projects on my **[Portfolio](https://rayapatiravitheja.netlify.app/)** or **[GitHub Repositories](https://github.com/rayapatiravitheja?tab=repositories)**.
 
