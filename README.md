@@ -88,20 +88,17 @@ Uses context-aware prompts to flag edge-case bugs and logic problems and posts i
 
 ### **HQMS** — Hospital Queue Management System
 Streamlines patient registration, appointment scheduling, and real-time queue tracking for hospital workflows.  
+Built on a **Node.js**, **Express**, and **MongoDB** backend with a **Flask** and **scikit-learn** service for queue/wait-time intelligence.  
 Reduces front-desk bottlenecks with structured queue states and role-based operational views.  
-Built with a relational backend to ensure reliable, consistent patient and visit record management.  
-🔗 **[GitHub Repo](https://github.com/rayapatiravitheja?tab=repositories&q=HQMS)** · `Java` `MySQL` `Full-Stack`
+🔗 **[GitHub Repo](https://github.com/rayapatiravitheja?tab=repositories&q=HQMS)** · `Node.js` `Express.js` `MongoDB` `Flask` `Scikit-Learn`
+
+### **Veritas Exam** — AI-Proctored Online Examination Platform
+Full-stack online examination and proctoring platform powered by **Supabase** (Auth, PostgreSQL, Row-Level Security, and real-time storage).  
+Supports timed assessments, automated grading, and integrity monitoring to prevent tab-switching and unauthorized assistance.  
+Provides role-based dashboards for instructors to create exams and review submissions, and for students to take proctored tests.  
+🔗 **[GitHub Repo](https://github.com/rayapatiravitheja?tab=repositories&q=Veritas)** · `React.js` `Supabase` `PostgreSQL` `Applied AI`
 
 > 🔗 Explore more projects on my **[Portfolio](https://rayapatiravitheja.netlify.app/)** or **[GitHub Repositories](https://github.com/rayapatiravitheja?tab=repositories)**.
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=rayapatiravitheja&show_icons=true&theme=transparent&hide_border=true" alt="Rayapati Ravi Theja's GitHub Stats" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayapatiravitheja&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
-</div>
 
 ---
 
