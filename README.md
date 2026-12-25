@@ -113,14 +113,6 @@ Provides role-based dashboards for instructors to create exams and review submis
 
 ---
 
-## 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rayapatiravitheja&theme=github-compact&hide_border=true&area=true" alt="Rayapati Ravi Theja's GitHub Contribution Graph" />
-</div>
-
----
-
 <div align="center">
   <sub>Open to opportunities, client work, and open-source collaboration — connect with me on <a href="https://www.linkedin.com/in/rayapati-ravi-theja">LinkedIn</a> or visit my <a href="https://rayapatiravitheja.netlify.app/">Portfolio</a>.</sub>
 </div>
