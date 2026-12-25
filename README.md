@@ -13,7 +13,7 @@ Building practical full-stack web applications and applied AI systems—from MER
 
 ---
 
-## 🚀 About Me
+## 🚀 Who am I
 
 - 🎓 **Computer Science & Engineering** undergraduate specializing in **Artificial Intelligence & Machine Learning**
 - 💻 **Full-Stack & Java Development:** Designing responsive frontends, RESTful APIs, and database-backed applications using the **MERN stack** and **Java**
