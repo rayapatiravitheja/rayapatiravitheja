@@ -23,6 +23,17 @@ Building practical full-stack web applications and applied AI systems—from MER
 
 ---
 
+## 🎓 Education
+
+- **Kalasalingam Academy of Research and Education**, Virudhunagar, Tamil Nadu *(2023 – 2027)*  
+  B.Tech in Computer Science and Engineering (AIML)
+- **Sri Chaitanya Junior College**, Vijayawada, Andhra Pradesh *(2021 – 2023)*  
+  Intermediate (MPC)
+- **Sri Chaitanya Techno School**, Anantapur, Andhra Pradesh *(2020 – 2021)*  
+  Secondary School Education
+
+---
+
 ## 🛠️ Tech Stack
 
 **Languages**  
@@ -99,17 +110,6 @@ Provides role-based dashboards for instructors to create exams and review submis
 🔗 **[GitHub Repo](https://github.com/rayapatiravitheja?tab=repositories&q=Veritas)** · `React.js` `Supabase` `PostgreSQL` `Applied AI`
 
 > 🔗 Explore more projects on my **[Portfolio](https://rayapatiravitheja.netlify.app/)** or **[GitHub Repositories](https://github.com/rayapatiravitheja?tab=repositories)**.
-
----
-
-## 🎓 Education
-
-- **Kalasalingam Academy of Research and Education**, Virudhunagar, Tamil Nadu *(2023 – 2027)*  
-  B.Tech in Computer Science and Engineering (AIML)
-- **Sri Chaitanya Junior College**, Vijayawada, Andhra Pradesh *(2021 – 2023)*  
-  Intermediate (MPC)
-- **Sri Chaitanya Techno School**, Anantapur, Andhra Pradesh *(2020 – 2021)*  
-  Secondary School Education
 
 ---
 
