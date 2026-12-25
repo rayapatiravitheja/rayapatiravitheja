@@ -18,7 +18,7 @@ Building practical full-stack web applications and applied AI systems—from MER
 - 🎓 **Computer Science & Engineering** undergraduate specializing in **Artificial Intelligence & Machine Learning**
 - 💻 **Full-Stack & Java Development:** Designing responsive frontends, RESTful APIs, and database-backed applications using the **MERN stack** and **Java**
 - 🤖 **Applied AI:** Building practical **LLM**, **RAG**, and **ML** workflows that solve real-world engineering and productivity problems
-- 📜 **Certifications:** IBM *Artificial Intelligence Fundamentals* (2026) · Hugging Face *AI Agents* (2026)
+- 📜 **Certifications:** [IBM *Artificial Intelligence Fundamentals* (2026)](https://www.credly.com/badges/8cdec7f2-c4f0-48a2-8a27-fe11df0b9498/public_url) · Hugging Face *AI Agents* (2026)
 - 🤝 **Open to:** Software engineering roles, freelance/client projects, and open-source collaboration
 
 ---
