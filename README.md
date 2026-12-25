@@ -102,6 +102,17 @@ Provides role-based dashboards for instructors to create exams and review submis
 
 ---
 
+## 🎓 Education
+
+- **Kalasalingam Academy of Research and Education**, Virudhunagar, Tamil Nadu *(2023 – 2027)*  
+  B.Tech in Computer Science and Engineering (AIML)
+- **Sri Chaitanya Junior College**, Vijayawada, Andhra Pradesh *(2021 – 2023)*  
+  Intermediate (MPC)
+- **Sri Chaitanya Techno School**, Anantapur, Andhra Pradesh *(2020 – 2021)*  
+  Secondary School Education
+
+---
+
 <div align="center">
   <sub>Open to opportunities, client work, and open-source collaboration — connect with me on <a href="https://www.linkedin.com/in/rayapati-ravi-theja">LinkedIn</a> or visit my <a href="https://rayapatiravitheja.netlify.app/">Portfolio</a>.</sub>
 </div>
